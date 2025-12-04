@@ -1,0 +1,14 @@
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\bin\Debug\net9.0\hangman game.exe
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\bin\Debug\net9.0\hangman game.deps.json
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\bin\Debug\net9.0\hangman game.runtimeconfig.json
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\bin\Debug\net9.0\hangman game.dll
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\bin\Debug\net9.0\hangman game.pdb
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\obj\Debug\net9.0\hangman game.GeneratedMSBuildEditorConfig.editorconfig
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\obj\Debug\net9.0\hangman game.AssemblyInfoInputs.cache
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\obj\Debug\net9.0\hangman game.AssemblyInfo.cs
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\obj\Debug\net9.0\hangman game.csproj.CoreCompileInputs.cache
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\obj\Debug\net9.0\hangman game.dll
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\obj\Debug\net9.0\refint\hangman game.dll
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\obj\Debug\net9.0\hangman game.pdb
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\obj\Debug\net9.0\hangman game.genruntimeconfig.cache
+C:\iliad\Inholland\term2\programing\hangman_game\hangman game\obj\Debug\net9.0\ref\hangman game.dll
