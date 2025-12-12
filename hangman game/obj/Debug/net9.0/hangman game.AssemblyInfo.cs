@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("hangman game")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f0a8bea4d127ac1dedeeb8ffafb1fc4539c8afc")]
 [assembly: System.Reflection.AssemblyProductAttribute("hangman game")]
 [assembly: System.Reflection.AssemblyTitleAttribute("hangman game")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

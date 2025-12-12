@@ -24,7 +24,7 @@ namespace hangman_game
 
         public bool SecretWordIsGuessed { get { return SecretWord == GuessedWord; } }
 
-        
+
 
         public HangmanGame(string secretword)
         {
@@ -38,40 +38,42 @@ namespace hangman_game
             }
             AttemptsLeft = MaxAttempt;
             EnteredLetter = new List<char>();
-            
+
         }
 
         private void UpdateGuessedWord(char letter)
         {
-            
-            
-            
+
+
+
             for (int i = 0; i < SecretWord.Length; i++)
             {
-                
+
                 if (SecretWord[i] == letter)
                     chars[i] = letter;
-                else
-                    continue;
+                //else
+                //    continue;
 
             }
 
             GuessedWord = string.Empty;
 
-            foreach (char c in chars) {
+            foreach (char c in chars)
+            {
                 GuessedWord += c;
             }
-            
+
 
         }
 
-        public void PlayGame() 
+        public void PlayGame()
         {
-            for (int i=0; i < MaxAttempt; i++)
+            for (int i = 0; i < MaxAttempt; i++)
             {
                 DisplayGuessedWord(GuessedWord);
 
                 char letter = ReadLetter(EnteredLetter);
+                EnteredLetter.Add(letter);
 
                 UpdateGuessedWord(letter);
 
@@ -84,7 +86,7 @@ namespace hangman_game
                 if (SecretWordIsGuessed)
                 {
                     Console.WriteLine("You won!");
-                        return;
+                    return;
                 }
             }
             Console.WriteLine("you lost!");
@@ -98,56 +100,5 @@ namespace hangman_game
         public abstract void DisplayAttemptsLeft(int attemptsLeft);
 
     }
-    public class ConsoleHangmanGame : HangmanGame
-    {
-        public ConsoleHangmanGame(string secretword) : base(secretword) 
-        { 
-            
-        }
 
-        public override char ReadLetter(List<char> blacklistLetters)
-        {
-            char letter;
-
-            do
-            {
-                Console.WriteLine("Enter a letter");
-
-                ConsoleKeyInfo key = Console.ReadKey();
-
-                letter = key.KeyChar;
-
-                Console.WriteLine();
-
-            }
-            while (blacklistLetters.Contains(letter));
-
-            blacklistLetters.Add(letter);
-
-            return letter;
-        }
-
-        public override void DisplayGuessedWord(string guessedWord)
-        {
-            foreach(char letter in guessedWord) 
-            {
-                Console.Write(letter + " | ");
-            }
-            Console.WriteLine();
-        }
-
-        public override void DisplayEnteredLetters(List<char> letters)
-        {
-            Console.Write("Entered letters : ");
-            foreach (char letter in letters) Console.Write(letter + " ");
-            Console.WriteLine();
-        }
-
-        public override void DisplayAttemptsLeft(int attemptsLeft)
-        {
-            Console.WriteLine("Attempts left: " + attemptsLeft);
-        }
-    }
-
-    
 }
